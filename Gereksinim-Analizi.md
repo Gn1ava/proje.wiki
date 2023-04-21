@@ -5,7 +5,7 @@
 4. Ürünleri Gör
 5. Sepete Ekle
 6. Ürün Sil
-7. Ek ürün ekle
+7. Ek Ürünler
 8. Kampanyalar
 9. Sepeti Onayla
 10. Çıkış Yap
