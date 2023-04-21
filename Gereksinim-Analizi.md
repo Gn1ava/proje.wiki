@@ -1,11 +1,11 @@
 ### Gereksinimler
 1. Kayıt ol
 2. Giriş Yap
-3. Arama Çubuğu
-4. Lens Ekle
-5. Lens Sil
-6. Lens Güncelle
-7. Lensleri Listele
+3. Ara
+4. Ürünleri Listele
+5. Ürün Ekle
+6. Ürün Sil
+7. Ek ürün seç
 8. Kampanyalar
-9. Ek ürünler
-10. Satın al
+9. Satın Al
+10. Çıkış Yap
