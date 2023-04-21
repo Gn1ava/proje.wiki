@@ -1,7 +1,7 @@
 ### Gereksinimler
 1. Kayıt ol
 2. Giriş Yap
-3. Ara
+3. Arama
 4. Ürünleri Listele
 5. Ürün Ekle
 6. Ürün Sil
