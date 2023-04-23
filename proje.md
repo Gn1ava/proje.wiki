@@ -1,14 +1,10 @@
 ## **TRENDLENS**
 ### **Proje Tanımı**: 
 Renkli ve şeffaf (ölçülü) lenslerin satışı.En uygun fiyata, en kaliteli, en çok tercih edilen ve en doğal lensler TRENDLENS sitesinde. Her göz ölçülerine uygun ve her renkte lensler mevcuttur. Kullanıcılar, kendi göz renkleriyle uyumlu renkli lensler seçebilecekleri gibi, bambaşka bakışlara sahip olmak için de birbirinden büyüleyici renklerde lensler de tercih edebilirler. İstediğiniz ürünü seçin, en uygun fiyata, en kısa sürede adresinize ulaştıralım. Müşteri memnuniyeti bizim işimiz! Yeni ürünlerimizden haberdar olmak için bizi takip etmeyi unutmayın.
-### Proje Kategorisi:
-e-ticaret
-### Referans Uygulama: 
-[trendlens.com](https://github.com/Gn1ava/proje/wiki/)
-### Grup Adı: 
-gnlava
-### Proje Ekibi: 
-Günel
+### Proje Kategorisi: e-ticaret
+### Referans Uygulama:  [trendlens.com](https://github.com/Gn1ava/proje/wiki/)
+### Grup Adı:  gnlava
+### Proje Ekibi:  Günel Eliyeva
 1. [Proje Planı](https://github.com/Gn1ava/proje/wiki/Proje-Plan%C4%B1)
 2. [Gereksinim Analizi](https://github.com/Gn1ava/proje/wiki/Gereksinim-Analizi)
 3. [Durum Diyagramı](https://github.com/Gn1ava/proje/wiki/Durum-Diyagram%C4%B1)
